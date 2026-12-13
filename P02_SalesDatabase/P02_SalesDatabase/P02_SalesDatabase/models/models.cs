@@ -14,6 +14,9 @@ public class Product
 
     public decimal Price { get; set; }
 
+    [MaxLength(250)]
+    public string Description { get; set; } = "No description";
+
     public ICollection<Sale> Sales { get; set; } = new List<Sale>();
 }
 

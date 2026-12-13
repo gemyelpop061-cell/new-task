@@ -161,3 +161,4 @@ C:\new-task\P02_SalesDatabase\P02_SalesDatabase\P02_SalesDatabase\obj\Debug\net1
 C:\new-task\P02_SalesDatabase\P02_SalesDatabase\P02_SalesDatabase\obj\Debug\net10.0\P02_SalesDatabase.pdb
 C:\new-task\P02_SalesDatabase\P02_SalesDatabase\P02_SalesDatabase\obj\Debug\net10.0\P02_SalesDatabase.genruntimeconfig.cache
 C:\new-task\P02_SalesDatabase\P02_SalesDatabase\P02_SalesDatabase\obj\Debug\net10.0\ref\P02_SalesDatabase.dll
+C:\new-task\P02_SalesDatabase\P02_SalesDatabase\P02_SalesDatabase\bin\Debug\net10.0\P02_SalesDatabase.runtimeconfig.dev.json

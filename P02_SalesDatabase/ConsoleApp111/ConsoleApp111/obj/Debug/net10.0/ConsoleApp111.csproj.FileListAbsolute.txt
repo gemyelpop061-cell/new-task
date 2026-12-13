@@ -1,0 +1,16 @@
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\bin\Debug\net10.0\ConsoleApp111.exe
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\bin\Debug\net10.0\ConsoleApp111.deps.json
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\bin\Debug\net10.0\ConsoleApp111.runtimeconfig.json
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\bin\Debug\net10.0\ConsoleApp111.dll
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\bin\Debug\net10.0\ConsoleApp111.pdb
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.GeneratedMSBuildEditorConfig.editorconfig
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.AssemblyInfoInputs.cache
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.AssemblyInfo.cs
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.csproj.CoreCompileInputs.cache
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.sourcelink.json
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.dll
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\refint\ConsoleApp111.dll
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.pdb
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleApp111.genruntimeconfig.cache
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ref\ConsoleApp111.dll
+C:\new-task\P02_SalesDatabase\ConsoleApp111\ConsoleApp111\obj\Debug\net10.0\ConsoleA.1DCBBCC0.Up2Date

@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|c:\\new-task\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|solutionrelative:p01_studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|c:\\new-task\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|solutionrelative:p01_studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|c:\\new-task\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem\\migrations\\20261210014235_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|solutionrelative:p01_studentsystem\\migrations\\20261210014235_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|c:\\new-task\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,14 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|c:\\new-task\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|solutionrelative:p01_studentsystem\\p01_studentsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|c:\\new-task\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|solutionrelative:p01_studentsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|c:\\new-task\\p01_studentsystem\\p01_studentsystem\\p01_studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F33CED67-A116-4902-A879-3EFE6AF4AC8B}|P01_StudentSystem\\P01_StudentSystem.csproj|solutionrelative:p01_studentsystem\\data\\studentsystemcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,50 +34,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "20261210014235_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.Designer.cs",
+              "RelativeToolTip": "P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T01:45:22.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "20261210014235_InitialCreate.cs",
               "DocumentMoniker": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.cs",
               "RelativeDocumentMoniker": "P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.cs",
               "ToolTip": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.cs",
               "RelativeToolTip": "P01_StudentSystem\\Migrations\\20261210014235_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T01:42:35.726Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "StudentSystemContext.cs",
               "DocumentMoniker": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\data\\StudentSystemContext.cs",
               "RelativeDocumentMoniker": "P01_StudentSystem\\data\\StudentSystemContext.cs",
               "ToolTip": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\data\\StudentSystemContext.cs",
               "RelativeToolTip": "P01_StudentSystem\\data\\StudentSystemContext.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAqwMMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAAAMMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T01:30:46.616Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\models\\Student.cs",
               "RelativeDocumentMoniker": "P01_StudentSystem\\models\\Student.cs",
               "ToolTip": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\models\\Student.cs",
               "RelativeToolTip": "P01_StudentSystem\\models\\Student.cs",
-              "ViewState": "AgIAAGEAAAAAAAAAAAAnwG0AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwHMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T01:29:58.724Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "P01_StudentSystem",
               "DocumentMoniker": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem.csproj",
               "RelativeDocumentMoniker": "P01_StudentSystem\\P01_StudentSystem.csproj",
@@ -90,7 +107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\new-task\\P01_StudentSystem\\P01_StudentSystem\\P01_StudentSystem\\Program.cs",
               "RelativeDocumentMoniker": "P01_StudentSystem\\Program.cs",

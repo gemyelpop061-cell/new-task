@@ -1,6 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using P02_SalesDatabase.Models;
-using System.Reflection.Emit;
 
 namespace P02_SalesDatabase.Data;
 
@@ -17,7 +16,7 @@ public class SalesContext : DbContext
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
         optionsBuilder.UseSqlServer(
-            "Server=.;Database=SalesDatabase;Trusted_Connection=True;TrustServerCertificate=True");
+            "Server=(localdb)\\MSSQLLocalDB;Database=SalesDatabase;Trusted_Connection=True;TrustServerCertificate=True");
     }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -38,6 +37,10 @@ public class SalesContext : DbContext
             .HasOne(s => s.Store)
             .WithMany(st => st.Sales)
             .HasForeignKey(s => s.StoreId);
+
+        modelBuilder.Entity<Sale>()
+            .Property(s => s.Date)
+            .HasDefaultValueSql("GETDATE()");
     }
 }
 
